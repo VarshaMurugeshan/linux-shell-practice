@@ -1,0 +1,5 @@
+*.log
+*.swp
+*.pem
+.env
+*credentials*
